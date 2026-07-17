@@ -1,0 +1,19 @@
+spring:
+  threads:
+    virtual:
+      enabled: true
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/electro_prod_db
+    username: admin
+    password: electroshop
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+
+store:
+  name: "ElectroShop"
+  discount-rate: 5
+  description: "Official production store for industrial-grade IoT components."
